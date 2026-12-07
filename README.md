@@ -4,6 +4,8 @@ If you pay for several AI services, checking how much you have used means openin
 
 ![The menu, one row per source](docs/screenshots/nuncquantum_menu.jpg)
 
+![The menu with every source listed](docs/screenshots/nuncquantum_menu_all_sources.jpg)
+
 ![Sources in Settings](docs/screenshots/nuncquantum_settings.jpg)
 
 Download the latest version from [Releases](https://github.com/diligiteiust/NuncQuantum-App/releases/latest) or from [diligiteiustitiam.world/nuncquantum](https://diligiteiustitiam.world/nuncquantum/). It needs macOS 14 or later.
